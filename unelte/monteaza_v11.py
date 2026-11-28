@@ -13,7 +13,7 @@ FONT = os.path.join(HERE, "fonturi", "fredoka-latin-700-normal.woff")
 OUT = sys.argv[1]; WANT = [int(x) for x in sys.argv[2:]] or list(range(1, 21)); FULL = len(sys.argv) <= 2
 TMP = "/tmp/claude-0/-home-user-youtube-/57eeb2af-5218-5815-9c30-1db477c1a629/scratchpad/build11"; os.makedirs(TMP, exist_ok=True)
 W, H = 1920, 1080; V = "scale=1920:1080,fps=30,format=yuv420p,setsar=1"
-ENC = ["-an", "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-r", "30", "-video_track_timescale", "15360"]
+ENC = ["-an", "-c:v", "libx264", "-crf", "23", "-preset", "veryfast", "-r", "30", "-video_track_timescale", "15360"]
 CD, REV = 3, 8.5
 CW, CH = 1240, 698; X0, Y0 = 610, 70   # video-ul în cartonaș
 INS = ["police-car", "school-bus", "fire-truck", "tram", "helicopter", "big-truck", "ambulance", "speedboat", "train", "monster-truck",
@@ -95,11 +95,11 @@ def round_video(r):
 # ---------- intro (doar „Who said BOOM BOOM?”) + Subscribe ----------
 IP = f"{M}/voci-noi/pip/P-who-said-vroom-vroom.mp3"
 ILEN = round(0.15 + dur(IP) + 0.3, 2)
-it = Image.new("RGBA", (W, H), (0, 0, 0, 0)); f = ImageFont.truetype(FONT, 150)
+it = Image.new("RGBA", (W, H), (0, 0, 0, 0)); f = ImageFont.truetype(FONT, 122)
 for i, (s, y) in enumerate((("Who Said", 40), ("VROOM VROOM?", 200))):
-    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).text((1390, y + 10), s, font=f, fill=(0, 0, 0, 120), anchor="ma", stroke_width=16, stroke_fill=(0, 0, 0, 120))
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).text((1330, y + 10), s, font=f, fill=(0, 0, 0, 120), anchor="ma", stroke_width=16, stroke_fill=(0, 0, 0, 120))
     it.alpha_composite(sh.filter(ImageFilter.GaussianBlur(6)))
-    ImageDraw.Draw(it).text((1390, y), s, font=f, fill=(255, 255, 255, 255), anchor="ma", stroke_width=16, stroke_fill=(59, 42, 32, 255))
+    ImageDraw.Draw(it).text((1330, y), s, font=f, fill=(255, 255, 255, 255), anchor="ma", stroke_width=16, stroke_fill=(59, 42, 32, 255))
 it.save(f"{TMP}/intro-text.png")
 SB = f"{V9}/../video-08/imagini/suprapuneri/subscribe.png"
 run(["-i", f"{M}/clipuri/00-intro.mp4", "-loop", "1", "-framerate", "30", "-i", f"{TMP}/intro-text.png", "-loop", "1", "-framerate", "30", "-t", str(ILEN), "-i", SB,
