@@ -2,11 +2,11 @@
 
 Toate clipurile: 1920x1080, 30 fps, fără audio, libx264 crf 19, yuv420p.
 
-## 01 — lion — LIPSEȘTE
+## 01 — lion
 
-Nu am găsit un clip cu leu pe care să-l putem folosi:
-- Pexels (www.pexels.com) și Pixabay (pixabay.com) răspund cu HTTP 403 la cereri automate din acest mediu.
-- Pe Mixkit, toate cele ~30 de clipuri cu lei/leoaice (căutare „lion”, paginile 1–2) au **Restricted License** (doar uz personal), deci nu se pot folosi.
+- Sursă: fișier trimis de utilizator (`16199979_1280_720_30fps.mp4`, id stock 16199979)
+- Păstrat: tot clipul (9,7 s), scalat la 1920x1080
+- Conținut: un leu mascul cu coamă mare, în picioare pe iarbă, rage cu capul ridicat, apoi se uită spre cameră; copaci și cer albastru.
 
 ## 02 — elephant
 
@@ -18,8 +18,12 @@ Nu am găsit un clip cu leu pe care să-l putem folosi:
 
 ## 03 — horse
 
-- Sursă: https://mixkit.co/free-stock-video/white-horse-chewing-1157/
-- Autor: profil Mixkit `@rubenvelasco` (https://mixkit.co/@rubenvelasco/)
-- Licență: Mixkit Stock Video Free License
-- Păstrat: secundele 0.0–11.6 din original (tot clipul), varianta originală 1920x1080
-- Conținut: prim-plan cu capul și gâtul unui cal alb, în profil, care stă pe loc și mestecă, pe fundal de cer înnorat și palmieri; poartă un căpăstru subțire de frânghie, fără oameni în cadru.
+- Sursă: fișier trimis de utilizator (`6093604-hd_1280_720_24fps.mp4`, Pexels id 6093604); înlocuiește clipul Mixkit cu capul calului
+- Păstrat: secundele 6–18 (12 s), scalat la 1920x1080
+- Conținut: un cal alb întreg, pe pajiște, deschide gura (nechează); în spate, alți cai pasc.
+
+## 04 — sheep
+
+- Sursă: fișier trimis de utilizator (`20463982-hd_1920_1080_50fps.mp4`, Pexels id 20463982)
+- Păstrat: secundele 2–14 (12 s)
+- Conținut: o turmă de oi cu lână lungă și coarne răsucite pasc pe o pajiște, sub cer înnorat.
