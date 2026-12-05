@@ -1,7 +1,7 @@
 # Încărcare pe YouTube: Video 12
 
 **Fișierul:** `canal/guess-40-animals-video-12-1080p.mp4` (1920×1080, 14:30, 79 MB)
-**Thumbnail:** urmează.
+**Thumbnail:** `canal/video-12/thumbnail/guess-40-text.jpg` (cu „GUESS 40 ANIMALS”). Pentru testare A/B: `guess-40.jpg` (doar „40”).
 
 ## Titlu
 ```
