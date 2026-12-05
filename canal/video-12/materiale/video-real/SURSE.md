@@ -27,3 +27,27 @@ Toate clipurile: 1920x1080, 30 fps, fără audio, libx264 crf 19, yuv420p.
 - Sursă: fișier trimis de utilizator (`20463982-hd_1920_1080_50fps.mp4`, Pexels id 20463982)
 - Păstrat: secundele 2–14 (12 s)
 - Conținut: o turmă de oi cu lână lungă și coarne răsucite pasc pe o pajiște, sub cer înnorat.
+
+## 17 — gorilla
+
+- Sursă: fișier trimis de utilizator (`13608231_1920_1080_25fps.mp4`, id stock 13608231). Al doilea clip trimis (vertical, 15301914) nu e folosit: două gorile mici, departe.
+- Păstrat: secundele 0–12
+- Conținut: o gorilă mare (spate argintiu) stă jos, de aproape, pe iarbă, în fața unor trunchiuri.
+
+## 18 — woodpecker
+
+- Sursă: fișier trimis de utilizator (`15371973-hd_1920_1080_30fps.mp4`, Pexels id 15371973)
+- Păstrat: secundele 0–12
+- Conținut: o ciocănitoare cu creștet roșu, agățată de o hrănitoare-coșuleț verde, ciugulește; fundal neclar.
+
+## 19 — goose
+
+- Sursă: fișier trimis de utilizator (`16678633-hd_1920_1080_24fps.mp4`, Pexels id 16678633)
+- Păstrat: secundele 12–24
+- Conținut: o gâscă canadiană (cap și gât negru, obraz alb) pe apă, de aproape, își aranjează penele.
+
+## 20 — peacock
+
+- Sursă: fișier trimis de utilizator (`5013306-hd_1920_1080_30fps.mp4`, Pexels id 5013306)
+- Păstrat: secundele 0–12, decupat 1440x810 (x 120, y 30) și mărit la 1920x1080, ca păunul să fie mai mare
+- Conținut: un păun albastru cu coada ridicată și desfăcută, într-o curte cu nisip și copaci; alți păuni mici în fundal.
