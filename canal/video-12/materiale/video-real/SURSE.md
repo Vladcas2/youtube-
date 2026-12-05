@@ -51,3 +51,33 @@ Toate clipurile: 1920x1080, 30 fps, fără audio, libx264 crf 19, yuv420p.
 - Sursă: fișier trimis de utilizator (`5013306-hd_1920_1080_30fps.mp4`, Pexels id 5013306)
 - Păstrat: secundele 0–12, decupat 1440x810 (x 120, y 30) și mărit la 1920x1080, ca păunul să fie mai mare
 - Conținut: un păun albastru cu coada ridicată și desfăcută, într-o curte cu nisip și copaci; alți păuni mici în fundal.
+
+## 12 — bee
+
+- Sursă: fișier trimis de utilizator (`18282843-hd_1920_1080_24fps.mp4`, Pexels id 18282843)
+- Păstrat: secundele 2–14, decupat 1152x648 (x 360, y 150) și mărit, ca albinele să fie mai mari
+- Conținut: câteva albine pe o dalie roșu-galbenă, una zboară spre floare; fundal verde neclar.
+
+## 13 — mouse
+
+- Sursă: fișier trimis de utilizator (`2430298-hd_1920_1080_25fps.mp4`, Pexels id 2430298)
+- Păstrat: secundele 0–12, decupat 1440x810 (x 360, y 135) și mărit
+- Conținut: un șoricel maro de câmp merge pe pietriș și iarbă, cu frunze uscate.
+
+## 14 — parrot
+
+- Sursă: fișier trimis de utilizator (`16589498_2048_1080_30fps.mp4`, id stock 16589498)
+- Păstrat: secundele 0–12, tăiat la 1920 lățime (de la x 64)
+- Conținut: un papagal amazonian verde, cu fața portocalie, de aproape, se uită în jur; în spate se vede plasa voliere. (Desenul e un ara roșu.)
+
+## 15 — turkey
+
+- Sursă: fișier trimis de utilizator (`14774015_1920_1080_30fps.mp4`, id stock 14774015)
+- Păstrat: secundele 0–8, decupat 1152x648 (x 360, y 260) și mărit
+- Conținut: câțiva curcani pe iarbă, cu cozile desfăcute, se rotesc; la final unul cu capul roșu ciugulește.
+
+## 16 — hippo
+
+- Sursă: fișier trimis de utilizator (`11981982_1920_1080_30fps.mp4`, id stock 11981982)
+- Păstrat: tot clipul (11,7 s)
+- Conținut: un hipopotam întreg merge prin țarcul de la zoo (gard din pari), în soare, și vine spre cameră.
