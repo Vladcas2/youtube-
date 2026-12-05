@@ -81,3 +81,33 @@ Toate clipurile: 1920x1080, 30 fps, fără audio, libx264 crf 19, yuv420p.
 - Sursă: fișier trimis de utilizator (`11981982_1920_1080_30fps.mp4`, id stock 11981982)
 - Păstrat: tot clipul (11,7 s)
 - Conținut: un hipopotam întreg merge prin țarcul de la zoo (gard din pari), în soare, și vine spre cameră.
+
+## 07 — wolf
+
+- Sursă: fișier trimis de utilizator (`7577203-hd_1920_1080_25fps.mp4`, Pexels id 7577203)
+- Păstrat: secundele 0–12
+- Conținut: un lup cenușiu-maroniu stă pe o movilă, din profil, se uită în jur; la început se vede încă un lup în spate; copaci fără frunze.
+
+## 08 — goat
+
+- Sursă: fișier trimis de utilizator (`12339402_1920_1080_25fps.mp4`, id stock 12339402)
+- Păstrat: secundele 0–12, decupat 1280x720 (x 360, y 0) și mărit
+- Conținut: o capră albă întreagă stă în vegetație verde-gălbuie și întoarce capul.
+
+## 09 — chicken
+
+- Sursă: fișier trimis de utilizator (`8114888-hd_2048_1080_25fps.mp4`, Pexels id 8114888)
+- Păstrat: secundele 0–12, tăiat la 1920 lățime (de la x 64)
+- Conținut: găini negre ciugulesc pe iarbă, de aproape; în spate alte găini și o hrănitoare verde.
+
+## 10 — owl
+
+- Sursă: fișier trimis de utilizator (`14219310_1920_1080_30fps.mp4`, id stock 14219310)
+- Păstrat: secundele 0–11, decupat 1440x810 (x 480, y 0) și mărit
+- Conținut: o bufniță mare (buhă) stă pe o creangă, întoarce capul spre cameră; fundal de pădure neclar.
+
+## 11 — frog
+
+- Sursă: fișier trimis de utilizator (`12886412_1920_1080_240fps.mp4`, id stock 12886412)
+- Păstrat: secundele 0–12, decupat 960x540 (x 330, y 360) și mărit de 2 ori
+- Conținut: o broscuță de copac verde stă nemișcată pe o frunză, de aproape.
