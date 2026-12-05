@@ -111,3 +111,15 @@ Toate clipurile: 1920x1080, 30 fps, fără audio, libx264 crf 19, yuv420p.
 - Sursă: fișier trimis de utilizator (`12886412_1920_1080_240fps.mp4`, id stock 12886412)
 - Păstrat: secundele 0–12, decupat 960x540 (x 330, y 360) și mărit de 2 ori
 - Conținut: o broscuță de copac verde stă nemișcată pe o frunză, de aproape.
+
+## 05 — duck
+
+- Sursă: fișier trimis de utilizator (`17535478-hd_2048_1080_24fps.mp4`, Pexels id 17535478)
+- Păstrat: secundele 0–9, decupat 1440x810 (x 300, y 270) și mărit
+- Conținut: o rață sălbatică maro (femelă de mallard) înoată și stă pe un buștean în apă, de aproape.
+
+## 06 — tiger
+
+- Sursă: fișier trimis de utilizator (`7378625-hd_1280_720_24fps.mp4`, Pexels id 7378625)
+- Păstrat: secundele 0–12, scalat de la 720p
+- Conținut: un tigru mare merge drept spre cameră, cu gura ușor deschisă, pe lângă un gard de zoo.
